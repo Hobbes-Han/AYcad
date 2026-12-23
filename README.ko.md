@@ -10,9 +10,9 @@ Windows용 무료 3D CAD입니다. 부품, 조립품, 2D 도면, 배관, 하네�
 
 <img src="docs/images/vision_ko.png" width="420" alt="AI 연결(현재), 음성 설계, 실물 AR, 시선 편집, 가상 조립, 공간 설계(꿈)로 올라가는 여섯 계단">
 
-[![1분 소개 영상 보기](docs/images/video_ko.png)](docs/video/AYcad_ko.mp4)
+[![1분 소개 영상 보기](docs/images/video_ko.png)](https://www.youtube.com/watch?v=Ruduhp2Amqo)
 
-**▶ [1분 소개 영상 보기](docs/video/AYcad_ko.mp4)** (소리 있음)
+**▶ [1분 소개 영상 보기](https://www.youtube.com/watch?v=Ruduhp2Amqo)** (유튜브, 소리 있음)
 
 ![AYcad로 설계한 냉각 장치](docs/images/overview.png)
 

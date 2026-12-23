@@ -10,9 +10,9 @@ Free 3D CAD for Windows: parts, assemblies, drawings, piping and wire harness. Y
 
 <img src="docs/images/vision_en.png" width="560" alt="Six stairs: AI link (now), voice design, real-size AR, gaze editing, virtual assembly, spatial design (dream)">
 
-[![Watch the 1-minute video](docs/images/video_en.png)](docs/video/AYcad_en.mp4)
+[![Watch the 1-minute video](docs/images/video_en.png)](https://www.youtube.com/watch?v=ZjRtle8j6WU)
 
-**▶ [Watch the 1-minute video](docs/video/AYcad_en.mp4)** (with sound)
+**▶ [Watch the 1-minute video](https://www.youtube.com/watch?v=ZjRtle8j6WU)** (YouTube, with sound)
 
 ![A coolant unit designed in AYcad](docs/images/overview.png)
 
