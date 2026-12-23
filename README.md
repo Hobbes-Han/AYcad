@@ -8,6 +8,8 @@ Free 3D CAD for Windows: parts, assemblies, drawings, piping and wire harness. Y
 > that cuts work with AI, so you can spend more time with your family,<br>
 > and that lets you design even if your body makes it hard.
 
+<img src="docs/images/vision_en.png" width="560" alt="Six stairs: AI link (now), voice design, real-size AR, gaze editing, virtual assembly, spatial design (dream)">
+
 ![A coolant unit designed in AYcad](docs/images/overview.png)
 
 **Free to use, also at work. The source code is not public.** This repository holds the downloads and the reports.
