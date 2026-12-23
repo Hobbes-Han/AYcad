@@ -1,0 +1,27 @@
+AYcad free edition - terms of use (beta)
+
+1. Free of charge
+Everyone may use the AYcad free edition free of charge, at home and at work, companies included. The source code is not public.
+
+2. Your files
+The parts, assemblies, drawings and exported files you make with AYcad are yours.
+
+3. Not allowed
+- Changing the program and passing it on, selling it, or shipping it inside another product. Give others the official download address instead.
+- Reverse engineering or decompiling the program to find its source code, except where the law allows it.
+- For the open-source parts inside, their own licences come before these terms. The list and the full texts are in runtime\<version>\licenses of the install folder.
+
+4. Beta
+This is a test version. It can have errors, and functions and screens can change. Keep a backup of important files, and check dimensions and interference yourself before you make or order anything.
+
+5. What is sent
+The free edition has no account and sends us no design files and no usage data. The button Report on GitHub only opens a filled-in report in your browser; you submit it yourself. When you connect your own Claude, what goes to Claude follows your agreement with that service.
+
+6. No warranty
+The program is provided "as is", without any warranty of correctness or fitness for a purpose. As far as the law allows, we are not liable for damage from its use, except damage caused by intent or gross negligence.
+
+7. Later versions
+Later versions can have other terms and prices. You may keep using a version you already have under the terms it came with.
+
+8. Law
+These terms follow the law of the Republic of Korea. The Korean text is the binding one.
