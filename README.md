@@ -2,7 +2,7 @@
 
 **English** · [한국어](README.ko.md)
 
-Free 3D CAD for Windows: parts, assemblies, drawings, piping and wire harness. You can connect your own Claude and design by talking to it.
+Free 3D CAD for Windows: parts, assemblies, drawings, piping and wire harness. You can connect your own Claude, ChatGPT or Gemini and design by talking to it.
 
 > A tool that is free, so people without money can try it too,<br>
 > that cuts work with AI, so you can spend more time with your family,<br>
@@ -33,7 +33,15 @@ Free 3D CAD for Windows: parts, assemblies, drawings, piping and wire harness. Y
 
 ## 1. Design by talking
 
-Connect the Claude desktop app with **Start menu > Connect Claude**, restart Claude, and say what you need. Claude works through MCP, a standard way for an AI to use a program. Every step appears in the AYcad window as it is made.
+Choose your AI under **File > Connect AI**, press **Connect**, follow the window, and say what you need.
+
+| AI | App on your PC |
+|---|---|
+| Claude | Claude desktop app |
+| ChatGPT | ChatGPT desktop app |
+| Gemini | Google Antigravity app |
+
+One AI is connected at a time, and you can change it whenever you like. The AI works through MCP, a standard way for an AI to use a program. Every step appears in the AYcad window as it is made. The pictures below show Claude.
 
 **A part, from an empty file to its weight**
 
@@ -58,8 +66,9 @@ You work on one part while Claude works on another, each in its own window. On t
 **Good to know**
 
 - The result is a normal AYcad model with sketches, features and dimensions. You can go on by hand at any point.
-- Press **Release** to stop Claude and take the part over, and **Undo** to take steps back.
-- Claude is optional. Parts, assemblies and drawings can all be made with the mouse and the ribbon. Claude needs your own Claude account and an internet connection.
+- Press **Release** to stop the AI and take the part over, and **Undo** to take steps back.
+- An AI is optional. Parts, assemblies and drawings can all be made with the mouse and the ribbon. An AI needs your own account with its maker and an internet connection.
+- The AI you connect gets the design data it reads and sends it to its maker under your account.
 
 <sub>Recorded in AYcad 1.182.0, with the waiting time cut out. The lines beside "You" are examples of what to ask. The lines beside "Claude" are the commands that were run, some of them shortened.</sub>
 
@@ -91,7 +100,7 @@ The harness can also be drawn flat with its lengths and wire table, ready for th
 
 ![Flat harness drawing](docs/images/harness_drawing.png)
 
-Routes are made by asking Claude or by typing commands in the input line at the bottom of the window.
+Routes are made by asking the AI or by typing commands in the input line at the bottom of the window.
 
 ## 4. You decide what the AI may touch
 
@@ -99,19 +108,19 @@ Right-click a part in the assembly tree and choose **AI access**.
 
 ![AI access menu in the assembly tree](docs/images/ai_access_menu.png)
 
-| Setting | What Claude can do |
+| Setting | What the AI can do |
 |---|---|
 | **Allowed** | Open and change the part. This is the default. |
 | **Read only** | Open, measure and export the part, but not change it. |
 | **Banned** | See its name and position only. Opening, measuring and exporting are refused, also for an assembly that contains the part. |
 
-Only you can change this setting. You can add a reason, and Claude is shown it when it is refused. In this example Claude tried to change a read-only pump:
+Only you can change this setting. You can add a reason, and the AI is shown it when it is refused. In this example Claude tried to change a read-only pump:
 
 > Pump is protected from AI changes (read_only). Ask the user.
 
 ![The status bar reports the refused attempt](docs/images/ai_refused.png)
 
-**Good to know:** this protects your files inside AYcad. It does not lock the file for other programs. Keep confidential files outside any folder that you share with an AI.
+**Good to know:** this protects your files inside AYcad. It does not lock the file for other programs, and ChatGPT and Antigravity can open files on your PC by themselves. Keep confidential files outside any folder that you share with an AI.
 
 ## 5. Parts list (BOM)
 
