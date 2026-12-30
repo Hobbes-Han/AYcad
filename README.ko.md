@@ -8,7 +8,7 @@ Windows용 무료 3D CAD입니다. 부품, 조립품, 2D 도면, 배관, 하네�
 > AI로 일을 줄여서 가족과 시간을 더 보낼 수 있고<br>
 > 몸이 불편해도 설계할 수 있는 툴
 
-<img src="docs/images/vision_ko.png" width="420" alt="AI 연결(현재), 음성 설계, 실물 AR, 시선 편집, 가상 조립, 공간 설계(꿈)로 올라가는 여섯 계단">
+<img src="docs/images/vision_ko.png" width="420" alt="AI 연결, 음성 설계(현재), 실물 AR, 시선 편집(목업 설계 중), 가상 조립, 공간 설계(꿈)로 올라가는 여섯 계단">
 
 [![1분 소개 영상 보기](docs/images/video_ko.png)](https://www.youtube.com/watch?v=Ruduhp2Amqo)
 
